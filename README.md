@@ -1,7 +1,8 @@
 # StyleDecor – Smart Home & Ceremony Decoration Booking System
 
-**Live site:** `https://your-site.web.app` _(replace after deployment)_
-**Server repo:** `https://github.com/<your-username>/style-decor-server`
+Live site: https://style-decor-client-kappa.vercel.app
+
+Server repo: https://github.com/Fahim03-shah/style-decor-server
 
 ## Purpose
 StyleDecor is an appointment and project management system for a local decoration company that offers in-studio consultations and on-site decoration for homes and ceremonies. Clients browse packages, check decorator availability, pick a date and time slot, choose a service mode, pay online and follow their project's status live. Admins manage services, decorators, bookings and revenue. Decorators manage their assigned projects step by step.
